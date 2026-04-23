@@ -1,16 +1,25 @@
-## Hi there 👋
+Profissional em transição para a área de tecnologia, com foco em suporte técnico, testes de software e desenvolvimento.
 
-<!--
-**fabiosoftware/fabiosoftware** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+📍 Araruama/RJ  
+🎓 Estudante de Engenharia de Software  
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 Projetos
+
+- Sistema de Lista de Tarefas (Python)
+
+---
+
+## 🧠 Habilidades
+
+- Suporte técnico  
+- Testes de software  
+- Lógica de programação  
+- Resolução de problemas  
+
+---
+
+## 📫 Contato
+
+📧 fabiocoelhode59@gmail.com
